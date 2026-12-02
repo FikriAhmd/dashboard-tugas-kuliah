@@ -71,7 +71,7 @@ function App() {
       {/* Ganti NIM di bawah dengan NIM asli kamu */}
       <Navbar
         nama="Fikri Ahmad Ramdani"
-        nim="1237050003"
+        nim="1247050003"
         jurusan="Teknik Informatika - UIN SGD Bandung"
       />
 
